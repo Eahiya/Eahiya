@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="300" viewBox="0 0 580 300" role="img">
+<defs>
+  <linearGradient id="bgul" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1424"/><stop offset="1" stop-color="#070b14"/>
+  </linearGradient>
+  <radialGradient id="glul" cx="0.85" cy="0.1" r="0.8">
+    <stop offset="0" stop-color="#22c55e" stop-opacity="0.22"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="edgeul" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#7c5cff"/>
+  </linearGradient>
+  <pattern id="gridul" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+  </pattern>
+</defs>
+<style>
+  .pulse{animation:pulse 1.6s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  .draw{stroke-dasharray:2400;stroke-dashoffset:2400;animation:draw 3.2s ease-out forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  .fade{opacity:0;animation:fade .6s ease-out forwards}
+  @keyframes fade{to{opacity:1}}
+  .grow{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow .9s ease-out forwards}
+  @keyframes grow{to{transform:scaleY(1)}}
+  .spin{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+</style>
+<rect x="1" y="1" width="578" height="298" rx="18" fill="url(#bgul)" stroke="#1e2a3d" stroke-width="1.5"/>
+<rect x="1" y="1" width="578" height="298" rx="18" fill="url(#gridul)"/>
+<rect x="1" y="1" width="578" height="298" rx="18" fill="url(#glul)"/>
+<rect x="24" y="1" width="532" height="3" rx="1.5" fill="url(#edgeul)"/>
+<text x="32" y="52" font-family="'Courier New', Courier, monospace" font-size="12" letter-spacing="3" fill="#22c55e">// DATA · EDA</text>
+<text x="32" y="92" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#ffffff">Uberlytics</text>
+<text x="32" y="128" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#8aa0b8">Ride analytics of Greater Delhi: cleaning,</text>
+<text x="32" y="150" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#8aa0b8">EDA and an interactive demand dashboard.</text>
+<rect x="32" y="196" width="64" height="26" rx="13.0" fill="#0f1a2c" stroke="#2a3850"/><text x="64" y="213.3" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8aa0b8">Pandas</text>
+<rect x="104" y="196" width="58" height="26" rx="13.0" fill="#0f1a2c" stroke="#2a3850"/><text x="133" y="213.3" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8aa0b8">NumPy</text>
+<rect x="170" y="196" width="44" height="26" rx="13.0" fill="#0f1a2c" stroke="#2a3850"/><text x="192" y="213.3" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8aa0b8">EDA</text>
+<rect x="32" y="244" width="140" height="32" rx="16" fill="#22c55e" fill-opacity="0.12" stroke="#22c55e" stroke-opacity="0.55"/><circle class="pulse" cx="50" cy="260" r="5" fill="#22c55e"/><text x="64" y="265" font-family="'Courier New', Courier, monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#22c55e">LIVE DEMO  ▶</text>
+<rect class="grow" style="animation-delay:0.00s" x="402" y="129" width="12" height="29" rx="3" fill="#22c55e" fill-opacity="0.54"/>
+<rect class="grow" style="animation-delay:0.07s" x="420" y="115" width="12" height="43" rx="3" fill="#22c55e" fill-opacity="0.64"/>
+<rect class="grow" style="animation-delay:0.14s" x="438" y="81" width="12" height="77" rx="3" fill="#22c55e" fill-opacity="0.87"/>
+<rect class="grow" style="animation-delay:0.21s" x="456" y="100" width="12" height="58" rx="3" fill="#22c55e" fill-opacity="0.74"/>
+<rect class="grow" style="animation-delay:0.28s" x="474" y="67" width="12" height="91" rx="3" fill="#22c55e" fill-opacity="0.97"/>
+<rect class="grow" style="animation-delay:0.35s" x="492" y="91" width="12" height="67" rx="3" fill="#22c55e" fill-opacity="0.80"/>
+<rect class="grow" style="animation-delay:0.42s" x="510" y="120" width="12" height="38" rx="3" fill="#22c55e" fill-opacity="0.61"/>
+</svg>

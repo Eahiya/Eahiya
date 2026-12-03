@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img">
+<defs>
+  <linearGradient id="bgf1" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1424"/><stop offset="1" stop-color="#070b14"/>
+  </linearGradient>
+  <radialGradient id="glf1" cx="0.2" cy="0.1" r="0.8">
+    <stop offset="0" stop-color="#ff3d81" stop-opacity="0.22"/><stop offset="1" stop-color="#ff3d81" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="edgef1" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ff3d81"/><stop offset="1" stop-color="#00e5ff"/>
+  </linearGradient>
+  <pattern id="gridf1" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+  </pattern>
+</defs>
+<style>
+  .pulse{animation:pulse 1.6s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  .draw{stroke-dasharray:2400;stroke-dashoffset:2400;animation:draw 3.2s ease-out forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  .fade{opacity:0;animation:fade .6s ease-out forwards}
+  @keyframes fade{to{opacity:1}}
+  .grow{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow .9s ease-out forwards}
+  @keyframes grow{to{transform:scaleY(1)}}
+  .spin{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+</style>
+<rect x="1" y="1" width="1198" height="458" rx="18" fill="url(#bgf1)" stroke="#1e2a3d" stroke-width="1.5"/>
+<rect x="1" y="1" width="1198" height="458" rx="18" fill="url(#gridf1)"/>
+<rect x="1" y="1" width="1198" height="458" rx="18" fill="url(#glf1)"/>
+<rect x="24" y="1" width="1152" height="3" rx="1.5" fill="url(#edgef1)"/>
+<text x="48" y="64" font-family="'Courier New', Courier, monospace" font-size="14" letter-spacing="4" fill="#00e5ff">// HEADLINE PROJECT</text>
+<text x="48" y="118" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#ffffff">F1 Pit Strategy</text>
+<text x="48" y="168" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#ff3d81">Predictor</text>
+<text x="48" y="206" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#8aa0b8">Predicts every lap of a race with ML, searches</text>
+<text x="48" y="230" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#8aa0b8">1-, 2- and 3-stop strategies, and tells you</text>
+<text x="48" y="254" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#8aa0b8">which laps to pit on and why.</text>
+<g class="fade" style="animation-delay:0.2s"><rect x="48" y="290" width="160" height="76" rx="12" fill="#0f1a2c" stroke="#24324a"/><rect x="48" y="290" width="4" height="76" rx="2" fill="#00e5ff"/><text x="68" y="328" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#00e5ff">0.88</text><text x="68" y="352" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#8aa0b8">R² lap-time model</text></g>
+<g class="fade" style="animation-delay:0.35s"><rect x="220" y="290" width="160" height="76" rx="12" fill="#0f1a2c" stroke="#24324a"/><rect x="220" y="290" width="4" height="76" rx="2" fill="#7c5cff"/><text x="240" y="328" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#7c5cff">28</text><text x="240" y="352" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#8aa0b8">circuits modelled</text></g>
+<g class="fade" style="animation-delay:0.5s"><rect x="392" y="290" width="160" height="76" rx="12" fill="#0f1a2c" stroke="#24324a"/><rect x="392" y="290" width="4" height="76" rx="2" fill="#ff3d81"/><text x="412" y="328" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#ff3d81">~8 ms</text><text x="412" y="352" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#8aa0b8">strategy search</text></g>
+<rect x="48" y="390" width="58" height="26" rx="13.0" fill="#0f1a2c" stroke="#2a3850"/><text x="77" y="407.3" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8aa0b8">React</text>
+<rect x="114" y="390" width="71" height="26" rx="13.0" fill="#0f1a2c" stroke="#2a3850"/><text x="149" y="407.3" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8aa0b8">FastAPI</text>
+<rect x="193" y="390" width="105" height="26" rx="13.0" fill="#0f1a2c" stroke="#2a3850"/><text x="245" y="407.3" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8aa0b8">scikit-learn</text>
+<rect x="305" y="390" width="71" height="26" rx="13.0" fill="#0f1a2c" stroke="#2a3850"/><text x="341" y="407.3" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8aa0b8">PyTorch</text>
+<rect x="384" y="390" width="64" height="26" rx="13.0" fill="#0f1a2c" stroke="#2a3850"/><text x="416" y="407.3" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8aa0b8">FastF1</text>
+<rect x="457" y="390" width="64" height="26" rx="13.0" fill="#0f1a2c" stroke="#2a3850"/><text x="489" y="407.3" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8aa0b8">Docker</text>
+<rect x="600" y="40" width="560" height="380" rx="14" fill="#060a12" stroke="#1e2a3d"/>
+<text x="624" y="74" font-family="'Courier New', Courier, monospace" font-size="12" letter-spacing="2.5" fill="#5b6b80">LAP TIME TRACE · 2-STOP</text>
+<rect x="1032" y="54" width="77" height="32" rx="16" fill="#22c55e" fill-opacity="0.12" stroke="#22c55e" stroke-opacity="0.55"/><circle class="pulse" cx="1050" cy="70" r="5" fill="#22c55e"/><text x="1064" y="75" font-family="'Courier New', Courier, monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#22c55e">LIVE</text>
+<line x1="648" y1="110" x2="1132" y2="110" stroke="#ffffff" stroke-opacity="0.05"/>
+<line x1="648" y1="170" x2="1132" y2="170" stroke="#ffffff" stroke-opacity="0.05"/>
+<line x1="648" y1="230" x2="1132" y2="230" stroke="#ffffff" stroke-opacity="0.05"/>
+<line x1="648" y1="290" x2="1132" y2="290" stroke="#ffffff" stroke-opacity="0.05"/>
+<line x1="648" y1="350" x2="1132" y2="350" stroke="#ffffff" stroke-opacity="0.05"/>
+<polyline class="draw" points="648.0,243.9 657.3,245.1 666.6,244.2 675.9,242.1 685.2,238.9 694.5,234.7 703.8,229.8 713.2,224.0 722.5,217.6 731.8,210.6 741.1,202.9 750.4,194.7 759.7,185.8 769.0,176.5 778.3,166.7 787.6,156.3 796.9,145.5 806.2,134.3" fill="none" stroke="#ff3b3b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:0.00s"/>
+<text x="727" y="380" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="11" letter-spacing="1.5" fill="#ff3b3b">SOFT</text>
+<rect x="648" y="358" width="158" height="4" rx="2" fill="#ff3b3b" fill-opacity="0.7"/>
+<polyline class="draw" points="815.5,281.1 824.8,283.2 834.2,284.0 843.5,283.9 852.8,283.2 862.1,281.9 871.4,280.0 880.7,277.7 890.0,275.0 899.3,271.8 908.6,268.2 917.9,264.3 927.2,260.0 936.5,255.4 945.8,250.5 955.2,245.2 964.5,239.7 973.8,233.8" fill="none" stroke="#facc15" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:0.54s"/>
+<text x="895" y="380" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="11" letter-spacing="1.5" fill="#facc15">MEDIUM</text>
+<rect x="816" y="358" width="158" height="4" rx="2" fill="#facc15" fill-opacity="0.7"/>
+<polyline class="draw" points="983.1,318.3 992.4,320.9 1001.7,322.8 1011.0,324.1 1020.3,325.0 1029.6,325.5 1038.9,325.7 1048.2,325.6 1057.5,325.3 1066.8,324.6 1076.2,323.7 1085.5,322.6 1094.8,321.3 1104.1,319.7 1113.4,318.0 1122.7,316.0 1132.0,313.9" fill="none" stroke="#e6edf7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.09s"/>
+<text x="1058" y="380" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="11" letter-spacing="1.5" fill="#e6edf7">HARD</text>
+<rect x="983" y="358" width="149" height="4" rx="2" fill="#e6edf7" fill-opacity="0.7"/>
+<g class="fade" style="animation-delay:1.4s"><line x1="811" y1="104" x2="811" y2="350" stroke="#ff3d81" stroke-dasharray="4 5" stroke-width="1.5"/><rect x="773" y="80" width="76" height="22" rx="11" fill="#ff3d81"/><text x="811" y="95" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="11" font-weight="700" fill="#ffffff">PIT L18</text></g>
+<g class="fade" style="animation-delay:1.9s"><line x1="978" y1="104" x2="978" y2="350" stroke="#ff3d81" stroke-dasharray="4 5" stroke-width="1.5"/><rect x="940" y="80" width="76" height="22" rx="11" fill="#ff3d81"/><text x="978" y="95" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="11" font-weight="700" fill="#ffffff">PIT L36</text></g>
+<text x="638" y="116" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="10" fill="#5b6b80">slow</text>
+<text x="638" y="350" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="10" fill="#5b6b80">fast</text>
+<text x="1136" y="402" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="11" fill="#5b6b80">LAP 1 → 53</text>
+<text x="624" y="402" font-family="'Courier New', Courier, monospace" font-size="11" fill="#5b6b80">illustrative</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img">
+<defs>
+  <linearGradient id="bgtk" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1424"/><stop offset="1" stop-color="#070b14"/>
+  </linearGradient>
+  <radialGradient id="gltk" cx="0.9" cy="0.1" r="0.8">
+    <stop offset="0" stop-color="#7c5cff" stop-opacity="0.22"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="edgetk" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#00e5ff"/>
+  </linearGradient>
+  <pattern id="gridtk" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+  </pattern>
+</defs>
+<style>
+  .pulse{animation:pulse 1.6s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  .draw{stroke-dasharray:2400;stroke-dashoffset:2400;animation:draw 3.2s ease-out forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  .fade{opacity:0;animation:fade .6s ease-out forwards}
+  @keyframes fade{to{opacity:1}}
+  .grow{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow .9s ease-out forwards}
+  @keyframes grow{to{transform:scaleY(1)}}
+  .spin{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+</style>
+<rect x="1" y="1" width="1198" height="318" rx="18" fill="url(#bgtk)" stroke="#1e2a3d" stroke-width="1.5"/>
+<rect x="1" y="1" width="1198" height="318" rx="18" fill="url(#gridtk)"/>
+<rect x="1" y="1" width="1198" height="318" rx="18" fill="url(#gltk)"/>
+<rect x="24" y="1" width="1152" height="3" rx="1.5" fill="url(#edgetk)"/>
+<text x="40" y="56" font-family="'Courier New', Courier, monospace" font-size="14" letter-spacing="4" fill="#00e5ff">// TECH STACK</text>
+<circle cx="46" cy="102" r="5" fill="#00e5ff"/>
+<text x="62" y="107" font-family="'Courier New', Courier, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#00e5ff">LANGUAGES</text>
+<g class="fade" style="animation-delay:0.00s"><rect x="220" y="86" width="71" height="32" rx="16.0" fill="#0f1a2c" stroke="#00e5ff55"/><text x="256" y="107.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">Python</text>
+<rect x="301" y="86" width="48" height="32" rx="16.0" fill="#0f1a2c" stroke="#00e5ff55"/><text x="325" y="107.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">C++</text>
+<rect x="359" y="86" width="55" height="32" rx="16.0" fill="#0f1a2c" stroke="#00e5ff55"/><text x="386" y="107.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">Java</text>
+<rect x="424" y="86" width="48" height="32" rx="16.0" fill="#0f1a2c" stroke="#00e5ff55"/><text x="448" y="107.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">SQL</text>
+<rect x="481" y="86" width="102" height="32" rx="16.0" fill="#0f1a2c" stroke="#00e5ff55"/><text x="533" y="107.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">JavaScript</text></g>
+<circle cx="46" cy="158" r="5" fill="#7c5cff"/>
+<text x="62" y="163" font-family="'Courier New', Courier, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#7c5cff">ML &amp; DATA</text>
+<g class="fade" style="animation-delay:0.15s"><rect x="220" y="142" width="118" height="32" rx="16.0" fill="#0f1a2c" stroke="#7c5cff55"/><text x="279" y="163.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">scikit-learn</text>
+<rect x="348" y="142" width="79" height="32" rx="16.0" fill="#0f1a2c" stroke="#7c5cff55"/><text x="388" y="163.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">PyTorch</text>
+<rect x="437" y="142" width="71" height="32" rx="16.0" fill="#0f1a2c" stroke="#7c5cff55"/><text x="472" y="163.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">Pandas</text>
+<rect x="518" y="142" width="63" height="32" rx="16.0" fill="#0f1a2c" stroke="#7c5cff55"/><text x="550" y="163.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">NumPy</text>
+<rect x="591" y="142" width="48" height="32" rx="16.0" fill="#0f1a2c" stroke="#7c5cff55"/><text x="615" y="163.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">NLP</text>
+<rect x="649" y="142" width="87" height="32" rx="16.0" fill="#0f1a2c" stroke="#7c5cff55"/><text x="692" y="163.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">Power BI</text>
+<rect x="745" y="142" width="79" height="32" rx="16.0" fill="#0f1a2c" stroke="#7c5cff55"/><text x="785" y="163.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">Jupyter</text></g>
+<circle cx="46" cy="214" r="5" fill="#ff3d81"/>
+<text x="62" y="219" font-family="'Courier New', Courier, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#ff3d81">WEB &amp; APIs</text>
+<g class="fade" style="animation-delay:0.30s"><rect x="220" y="198" width="63" height="32" rx="16.0" fill="#0f1a2c" stroke="#ff3d8155"/><text x="252" y="219.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">React</text>
+<rect x="293" y="198" width="79" height="32" rx="16.0" fill="#0f1a2c" stroke="#ff3d8155"/><text x="333" y="219.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">FastAPI</text>
+<rect x="382" y="198" width="55" height="32" rx="16.0" fill="#0f1a2c" stroke="#ff3d8155"/><text x="410" y="219.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">REST</text>
+<rect x="447" y="198" width="102" height="32" rx="16.0" fill="#0f1a2c" stroke="#ff3d8155"/><text x="499" y="219.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">WebSockets</text>
+<rect x="560" y="198" width="87" height="32" rx="16.0" fill="#0f1a2c" stroke="#ff3d8155"/><text x="603" y="219.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">Tailwind</text>
+<rect x="657" y="198" width="71" height="32" rx="16.0" fill="#0f1a2c" stroke="#ff3d8155"/><text x="692" y="219.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">SQLite</text></g>
+<circle cx="46" cy="270" r="5" fill="#22c55e"/>
+<text x="62" y="275" font-family="'Courier New', Courier, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#22c55e">SHIP IT</text>
+<g class="fade" style="animation-delay:0.45s"><rect x="220" y="254" width="48" height="32" rx="16.0" fill="#0f1a2c" stroke="#22c55e55"/><text x="244" y="275.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">Git</text>
+<rect x="278" y="254" width="71" height="32" rx="16.0" fill="#0f1a2c" stroke="#22c55e55"/><text x="313" y="275.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">Docker</text>
+<rect x="359" y="254" width="71" height="32" rx="16.0" fill="#0f1a2c" stroke="#22c55e55"/><text x="394" y="275.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">Vercel</text>
+<rect x="440" y="254" width="79" height="32" rx="16.0" fill="#0f1a2c" stroke="#22c55e55"/><text x="479" y="275.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">Netlify</text>
+<rect x="528" y="254" width="71" height="32" rx="16.0" fill="#0f1a2c" stroke="#22c55e55"/><text x="564" y="275.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">Render</text>
+<rect x="610" y="254" width="63" height="32" rx="16.0" fill="#0f1a2c" stroke="#22c55e55"/><text x="641" y="275.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf7">Colab</text></g>
+</svg>

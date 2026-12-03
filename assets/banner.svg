@@ -103,7 +103,7 @@
         <animate attributeName="opacity" values="0;1" begin="0.5s" dur="1s" fill="freeze"/>
       </text>
       <text x="64" y="246" font-family="'Courier New', monospace" font-size="15" fill="#8aa0b8" letter-spacing="1.5">
-        Predictive Analytics  |  Network Simulation  |  NLP  |  Full-Stack ML
+        Predictive Analytics  |  NLP  |  Full-Stack ML
         <animate attributeName="opacity" values="0;1" begin="0.9s" dur="1s" fill="freeze"/>
       </text>
       <g transform="translate(64 272)">
