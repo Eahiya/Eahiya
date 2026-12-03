@@ -36,27 +36,38 @@
 
 <div align="center">
 
-[![Open the live platform](https://img.shields.io/badge/▶%20OPEN%20THE%20LIVE%20PLATFORM-FF3D81?style=for-the-badge&logo=vercel&logoColor=white)](https://f1-strategy-platform.vercel.app/login)
+[![Open the live platform](https://img.shields.io/badge/▶%20OPEN%20THE%20LIVE%20PLATFORM-FF3D81?style=for-the-badge&logo=vercel&logoColor=white)](https://f1-strategy-platform.vercel.app/)
+[![Source code](https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Eahiya/f1-strategy-intelligence)
+[![Read the write-up](https://img.shields.io/badge/HOW%20IT%20WORKS-7C5CFF?style=for-the-badge&logo=readme&logoColor=white)](https://github.com/Eahiya/Eahiya/blob/main/F1-STRATEGY.md)
 
 </div>
 
-An AI-powered Formula 1 strategy platform for **real-time race simulation and pit-stop optimisation**. It takes the race state, runs it through a machine-learning model, and recommends when to pit.
+Pick a circuit and a starting tyre. The platform predicts every lap of the race with ML models, searches 1-, 2- and 3-stop strategies, and tells you **which laps to pit on and why**.
 
-📖 **[Read how it works: the full write-up](https://github.com/Eahiya/Eahiya/blob/main/F1-STRATEGY.md)**
+| | |
+|:--|:--|
+| 🧠 **Models** | Random Forest lap-time predictor (**R² 0.88, MAE 2.57 s**) and tyre-degradation model (**R² 0.94**), plus an experimental PyTorch LSTM |
+| 📊 **Data** | 67k laps from 100 simulated races on **28 circuits**, enriched with real FastF1 / OpenF1 data when available |
+| ⚡ **Speed** | Full 1/2/3-stop strategy search in a **median ~8 ms** |
+| 🔬 **Honest caveat** | It still over-recommends stops at low-wear tracks like Monza. [Why, and how I'm fixing it →](https://github.com/Eahiya/Eahiya/blob/main/F1-STRATEGY.md#7-what-i-learned-and-whats-still-wrong) |
 
 ```mermaid
 flowchart LR
-    A[🏁 Race State<br/>lap, tyres, gaps] --> B[⚛️ React Dashboard]
-    B --> C[⚡ FastAPI Backend]
-    C --> D[🧠 ML Strategy Model]
-    D --> E[📊 Pit Window and Compound Recommendation]
-    E --> B
+    A[🏁 Race setup] --> B[⚛️ React Dashboard]
+    B -->|REST + WebSocket| C[⚡ FastAPI]
+    C --> D[🧠 Lap-time + tyre models]
+    C -.-> F[📡 FastF1 real data]
+    D --> E[🔍 1/2/3-stop search]
+    F -.-> E
+    E --> G[📊 Pit laps + explanation]
+    G --> B
 ```
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ---
@@ -146,6 +157,7 @@ Task tracking, a Pomodoro timer and usage analytics in one browser-based dashboa
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -156,6 +168,7 @@ Task tracking, a Pomodoro timer and usage analytics in one browser-based dashboa
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
