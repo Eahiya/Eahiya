@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img">
+<defs>
+  <linearGradient id="bgnw" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1424"/><stop offset="1" stop-color="#070b14"/>
+  </linearGradient>
+  <radialGradient id="glnw" cx="0.1" cy="0.1" r="0.8">
+    <stop offset="0" stop-color="#22c55e" stop-opacity="0.22"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="edgenw" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#00e5ff"/>
+  </linearGradient>
+  <pattern id="gridnw" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+  </pattern>
+</defs>
+<style>
+  .pulse{animation:pulse 1.6s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  .draw{stroke-dasharray:2400;stroke-dashoffset:2400;animation:draw 3.2s ease-out forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  .fade{opacity:0;animation:fade .6s ease-out forwards}
+  @keyframes fade{to{opacity:1}}
+  .grow{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow .9s ease-out forwards}
+  @keyframes grow{to{transform:scaleY(1)}}
+  .spin{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+</style>
+<rect x="1" y="1" width="1198" height="168" rx="18" fill="url(#bgnw)" stroke="#1e2a3d" stroke-width="1.5"/>
+<rect x="1" y="1" width="1198" height="168" rx="18" fill="url(#gridnw)"/>
+<rect x="1" y="1" width="1198" height="168" rx="18" fill="url(#glnw)"/>
+<rect x="24" y="1" width="1152" height="3" rx="1.5" fill="url(#edgenw)"/>
+<g class="fade" style="animation-delay:0.00s"><circle class="pulse" cx="49" cy="56" r="5" fill="#7c5cff"/><text x="62" y="61" font-family="'Courier New', Courier, monospace" font-size="12" font-weight="700" letter-spacing="2.5" fill="#7c5cff">BUILDING</text><text x="44" y="100" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">NeuraHire</text><text x="44" y="126" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8aa0b8">AI career intelligence</text></g>
+<line x1="312" y1="40" x2="312" y2="130" stroke="#24324a"/>
+<g class="fade" style="animation-delay:0.12s"><circle cx="337" cy="56" r="5" fill="#00e5ff"/><text x="350" y="61" font-family="'Courier New', Courier, monospace" font-size="12" font-weight="700" letter-spacing="2.5" fill="#00e5ff">LEARNING</text><text x="332" y="100" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">LLMs &amp; GenAI</text><text x="332" y="126" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8aa0b8">applied ML in production</text></g>
+<line x1="600" y1="40" x2="600" y2="130" stroke="#24324a"/>
+<g class="fade" style="animation-delay:0.24s"><circle class="pulse" cx="625" cy="56" r="5" fill="#22c55e"/><text x="638" y="61" font-family="'Courier New', Courier, monospace" font-size="12" font-weight="700" letter-spacing="2.5" fill="#22c55e">LOOKING FOR</text><text x="620" y="100" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#ffffff">SWE / ML internships</text><text x="620" y="126" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8aa0b8">open now</text></g>
+<line x1="888" y1="40" x2="888" y2="130" stroke="#24324a"/>
+<g class="fade" style="animation-delay:0.36s"><circle cx="913" cy="56" r="5" fill="#ff3d81"/><text x="926" y="61" font-family="'Courier New', Courier, monospace" font-size="12" font-weight="700" letter-spacing="2.5" fill="#ff3d81">OFF THE CLOCK</text><text x="908" y="100" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">Formula 1</text><text x="908" y="126" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8aa0b8">strategy &amp; telemetry</text></g>
+</svg>
