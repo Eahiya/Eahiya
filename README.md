@@ -5,7 +5,7 @@
 <img src="assets/lights-out.svg" alt="Lights out and away we go" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=700&color=00D4FF&center=true&vCenter=true&width=780&lines=I+build+ML+systems+you+can+actually+click;F1+pit-strategy+AI%2C+live+and+deployed;5+live+projects+%7C+5+certifications+%7C+1+goal%3A+ship;Open+to+SWE+%2F+ML+internships" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=700&color=00D4FF&center=true&vCenter=true&width=780&lines=I+build+ML+systems+you+can+actually+click;Pitwall%3A+F1+strategy+from+103k+real+laps;5+live+projects+%7C+5+certifications+%7C+1+goal%3A+ship;Open+to+SWE+%2F+ML+internships" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -20,7 +20,7 @@
 <br/>
 
 > **I'm a B.E. CSE (AI & ML) student at Sri Krishna College of Technology, Coimbatore (2024–2028).**
-> I don't stop at notebooks. I turn models into products people can open in a browser: a race-strategy engine, an ATS career coach, a ride-analytics dashboard. Every project below is live.
+> I don't stop at notebooks. I turn models into products people can open in a browser: an F1 strategy engine built on 103k real laps, an ATS career coach, a ride-analytics dashboard. Every project below is live.
 
 <a href="https://eahiya-portfolio.netlify.app/"><img src="assets/stats.svg" alt="5 live projects, 5 certifications, 8.15 CGPA, graduating 2028" width="100%" /></a>
 
@@ -28,15 +28,19 @@
 
 <img src="assets/sec-s1.svg" alt="S1: Headline project" width="100%" />
 
-<a href="https://f1-strategy-platform.vercel.app/"><img src="assets/card-f1.svg" alt="F1 Pit Strategy Predictor: R² 0.88 lap-time model, 28 circuits, ~8 ms strategy search" width="100%" /></a>
+<a href="https://f1-strategy-platform.vercel.app/"><img src="assets/card-f1.svg" alt="Pitwall: F1 race strategy simulated from 103k real laps, 2,000 simulated races per plan, 81.8% of real race times inside the 80% band" width="100%" /></a>
+
+<a href="https://f1-strategy-platform.vercel.app/"><img src="https://raw.githubusercontent.com/Eahiya/f1-strategy-intelligence/main/docs/screenshots/race.gif" alt="One simulated Miami Grand Prix played on the real circuit outline" width="100%" /></a>
 
 <div align="center">
-<a href="https://f1-strategy-platform.vercel.app/"><img src="assets/btn-f1-live.svg" alt="Live platform" width="32%" /></a>
+<sub>One simulated Miami Grand Prix in Pitwall. Each dot is a pit plan; the running order and gaps update lap by lap.</sub>
+<br/><br/>
+<a href="https://f1-strategy-platform.vercel.app/"><img src="assets/btn-f1-live.svg" alt="Live app" width="32%" /></a>
 <a href="https://github.com/Eahiya/f1-strategy-intelligence"><img src="assets/btn-f1-code.svg" alt="Source code" width="32%" /></a>
-<a href="https://github.com/Eahiya/Eahiya/blob/main/F1-STRATEGY.md"><img src="assets/btn-f1-writeup.svg" alt="How it works" width="32%" /></a>
+<a href="https://github.com/Eahiya/f1-strategy-intelligence/blob/main/docs/METHODOLOGY.md"><img src="assets/btn-f1-writeup.svg" alt="Methodology" width="32%" /></a>
 </div>
 
-> 🔬 **Honest caveat:** it still over-recommends stops at low-wear tracks like Monza. [Why, and how I'm fixing it →](https://github.com/Eahiya/Eahiya/blob/main/F1-STRATEGY.md#7-what-i-learned-and-whats-still-wrong)
+> **Validated on races it never saw.** In a leave-one-race-out backtest over 84 dry races, 81.8% of real race times landed inside the simulated 80% range (target 75–85%), and the undercut model called 60% of 157 real undercuts right, against 54% for "the car ahead keeps the place". [How v1 became Pitwall →](https://github.com/Eahiya/Eahiya/blob/main/F1-STRATEGY.md)
 
 <br/>
 
@@ -87,12 +91,10 @@
 <img src="assets/sec-radio.svg" alt="Team radio: Let's talk" width="100%" />
 
 <div align="center">
-<a href="https://linkedin.com/in/eahiya-azad-1428b6324"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="24%" /></a>
-<a href="mailto:eahiyaazad@gmail.com"><img src="assets/btn-email.svg" alt="Email me" width="24%" /></a>
-<a href="https://eahiya-portfolio.netlify.app/"><img src="assets/btn-portfolio.svg" alt="Portfolio" width="24%" /></a>
-<a href="https://kaggle.com/eahiya"><img src="assets/btn-kaggle.svg" alt="Kaggle" width="24%" /></a>
-<a href="https://www.leetcode.com/eahiyaazad"><img src="assets/btn-leetcode.svg" alt="LeetCode" width="24%" /></a>
-<a href="https://twitter.com/eahiyaazad"><img src="assets/btn-x.svg" alt="X / Twitter" width="24%" /></a>
-<a href="https://instagram.com/eahiyaazad"><img src="assets/btn-instagram.svg" alt="Instagram" width="24%" /></a>
-<a href="https://github.com/Eahiya/Eahiya/raw/main/Eahiya_A_Resume.pdf"><img src="assets/btn-resume.svg" alt="Résumé" width="24%" /></a>
+<a href="https://linkedin.com/in/eahiya-azad-1428b6324"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="32%" /></a>
+<a href="mailto:eahiyaazad@gmail.com"><img src="assets/btn-email.svg" alt="Email me" width="32%" /></a>
+<a href="https://eahiya-portfolio.netlify.app/"><img src="assets/btn-portfolio.svg" alt="Portfolio" width="32%" /></a>
+<a href="https://kaggle.com/eahiya"><img src="assets/btn-kaggle.svg" alt="Kaggle" width="32%" /></a>
+<a href="https://www.leetcode.com/eahiyaazad"><img src="assets/btn-leetcode.svg" alt="LeetCode" width="32%" /></a>
+<a href="https://github.com/Eahiya/Eahiya/raw/main/Eahiya_A_Resume.pdf"><img src="assets/btn-resume.svg" alt="Résumé" width="32%" /></a>
 </div>
