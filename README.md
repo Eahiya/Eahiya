@@ -1,11 +1,9 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Eahiya A - AI & ML Engineer" width="100%" />
-
-<img src="assets/lights-out.svg" alt="Lights out and away we go" width="100%" />
+<img src="assets/hero.svg" alt="Eahiya A, AI & ML engineer in Coimbatore, India. I build ML systems people can actually use. Open to SWE / ML internships." width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=700&color=00D4FF&center=true&vCenter=true&width=780&lines=I+build+ML+systems+you+can+actually+click;Pitwall%3A+F1+strategy+from+103k+real+laps;5+live+projects+%7C+5+certifications+%7C+1+goal%3A+ship;Open+to+SWE+%2F+ML+internships" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=700&color=00D4FF&center=true&vCenter=true&width=780&lines=Pitwall%3A+F1+strategy+from+103k+real+laps;Bayesian+models+%C2%B7+Monte+Carlo+simulation+%C2%B7+full-stack+ML;5+live+projects+%7C+5+certifications" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -19,8 +17,7 @@
 
 <br/>
 
-> **I'm a B.E. CSE (AI & ML) student at Sri Krishna College of Technology, Coimbatore (2024–2028).**
-> I don't stop at notebooks. I turn models into products people can open in a browser: an F1 strategy engine built on 103k real laps, an ATS career coach, a ride-analytics dashboard. Every project below is live.
+> **I don't stop at notebooks.** I turn models into products people can open in a browser: an F1 strategy engine built on 103k real laps, an ATS career coach, a ride-analytics dashboard. Every project below is live.
 
 <a href="https://eahiya-portfolio.netlify.app/"><img src="assets/stats.svg" alt="5 live projects, 5 certifications, 8.15 CGPA, graduating 2028" width="100%" /></a>
 
