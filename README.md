@@ -2,11 +2,6 @@
 
 <img src="assets/hero.svg" alt="Eahiya A, AI & ML engineer and data scientist in Coimbatore, India. I build ML systems people can actually use. Open to SWE / ML internships." width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=700&color=00D4FF&center=true&vCenter=true&width=780&lines=Bayesian+modelling+%C2%B7+Monte+Carlo+simulation+%C2%B7+backtesting;Python+%C2%B7+JAX+%C2%B7+NumPyro+%C2%B7+FastAPI+%C2%B7+React;5+live+projects+%7C+5+certifications" alt="Typing SVG" />
-</a>
-
-<br/><br/>
 
 <a href="https://eahiya-portfolio.netlify.app/"><img src="assets/btn-portfolio.svg" alt="Portfolio" width="24%" /></a>
 <a href="https://linkedin.com/in/eahiya-azad-1428b6324"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="24%" /></a>
