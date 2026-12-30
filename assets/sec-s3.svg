@@ -29,16 +29,10 @@
 <rect x="1" y="1" width="1198" height="98" rx="18" fill="url(#grids3)"/>
 <rect x="1" y="1" width="1198" height="98" rx="18" fill="url(#gls3)"/>
 
-<rect x="28" y="24" width="62" height="52" rx="10" fill="#22c55e"/>
-<text x="59" y="58" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="22" font-weight="700" fill="#070b14">S3</text>
-<text x="114" y="54" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="1" fill="#ffffff">RIGHT NOW</text>
-<text x="116" y="78" font-family="'Courier New', Courier, monospace" font-size="13" letter-spacing="1" fill="#8aa0b8">what I'm working on this season</text>
-<text x="884" y="40" font-family="'Courier New', Courier, monospace" font-size="11" letter-spacing="3" fill="#5b6b80">SECTOR 3/6</text>
-<rect x="884" y="54" width="40" height="8" rx="4" fill="#7c5cff" fill-opacity="0.45"/>
-<rect x="930" y="54" width="40" height="8" rx="4" fill="#22c55e" fill-opacity="0.45"/>
-<rect x="976" y="54" width="40" height="8" rx="4" fill="#22c55e" fill-opacity="1"/>
-<rect x="1022" y="54" width="40" height="8" rx="4" fill="#1e2a3d" fill-opacity="1"/>
-<rect x="1068" y="54" width="40" height="8" rx="4" fill="#1e2a3d" fill-opacity="1"/>
-<rect x="1114" y="54" width="40" height="8" rx="4" fill="#1e2a3d" fill-opacity="1"/>
-<defs><linearGradient id="sws3" x1="0" x2="1"><stop offset="0" stop-color="#22c55e" stop-opacity="0"/><stop offset="0.5" stop-color="#22c55e"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></linearGradient></defs><rect x="24" y="94" width="1152" height="1" fill="#1e2a3d"/><rect x="24" y="93" width="220" height="3" rx="1.5" fill="url(#sws3)"><animate attributeName="x" values="-220;1200" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="28" y="24" width="64" height="52" rx="10" fill="#22c55e" fill-opacity="0.12" stroke="#22c55e" stroke-opacity="0.6"/>
+<text x="60" y="58" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="22" font-weight="700" fill="#22c55e">03</text>
+<text x="116" y="54" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="0.5" fill="#ffffff">RIGHT NOW</text>
+<text x="118" y="78" font-family="'Courier New', Courier, monospace" font-size="13" fill="#8aa0b8">// what I'm working on</text>
+<text x="1160" y="56" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="14" fill="#5b6b80"><tspan fill="#22c55e">~</tspan>/eahiya/<tspan fill="#22c55e">now</tspan><tspan class="pulse" fill="#e6edf7"> ▍</tspan></text>
+<defs><linearGradient id="sws3" x1="0" x2="1"><stop offset="0" stop-color="#22c55e" stop-opacity="0"/><stop offset="0.5" stop-color="#22c55e"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></linearGradient></defs><rect x="24" y="94" width="1152" height="1" fill="#1e2a3d"/><rect x="24" y="93" width="220" height="3" rx="1.5" fill="url(#sws3)"><animate attributeName="x" values="-220;1200" dur="5s" repeatCount="indefinite"/></rect>
 </svg>

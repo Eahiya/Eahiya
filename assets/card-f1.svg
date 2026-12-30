@@ -4,10 +4,10 @@
     <stop offset="0" stop-color="#0b1424"/><stop offset="1" stop-color="#070b14"/>
   </linearGradient>
   <radialGradient id="glf1" cx="0.2" cy="0.1" r="0.8">
-    <stop offset="0" stop-color="#e10600" stop-opacity="0.22"/><stop offset="1" stop-color="#e10600" stop-opacity="0"/>
+    <stop offset="0" stop-color="#00e5ff" stop-opacity="0.22"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
   </radialGradient>
   <linearGradient id="edgef1" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#e10600"/><stop offset="1" stop-color="#00e5ff"/>
+    <stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#7c5cff"/>
   </linearGradient>
   <pattern id="gridf1" width="32" height="32" patternUnits="userSpaceOnUse">
     <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
@@ -24,38 +24,47 @@
   @keyframes grow{to{transform:scaleY(1)}}
   .spin{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
   @keyframes spin{to{transform:rotate(360deg)}}
-  @keyframes growx{to{transform:scaleX(1)}}
 </style>
 <rect x="1" y="1" width="1198" height="458" rx="18" fill="url(#bgf1)" stroke="#1e2a3d" stroke-width="1.5"/>
 <rect x="1" y="1" width="1198" height="458" rx="18" fill="url(#gridf1)"/>
 <rect x="1" y="1" width="1198" height="458" rx="18" fill="url(#glf1)"/>
 <rect x="24" y="1" width="1152" height="3" rx="1.5" fill="url(#edgef1)"/>
-<text x="48" y="64" font-family="'Courier New', Courier, monospace" font-size="14" letter-spacing="4" fill="#00e5ff">// HEADLINE PROJECT</text>
-<text x="48" y="122" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#ffffff">Pit<tspan fill="#e10600">wall</tspan></text>
-<text x="48" y="156" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#e6edf7">F1 race strategy, simulated from real lap data</text>
-<text x="48" y="194" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#8aa0b8">Fits Bayesian tyre models to real F1 laps, races every</text>
-<text x="48" y="217" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#8aa0b8">legal pit plan 2,000 times, and recommends when to</text>
-<text x="48" y="240" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#8aa0b8">stop and on which tyres. Checked on races it never saw.</text>
-<g class="fade" style="animation-delay:0.2s"><rect x="48" y="276" width="172" height="80" rx="12" fill="#0f1a2c" stroke="#24324a"/><rect x="48" y="276" width="4" height="80" rx="2" fill="#00e5ff"/><text x="68" y="315" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#00e5ff">103k</text><text x="68" y="340" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8aa0b8">real laps, 92 races</text></g>
-<g class="fade" style="animation-delay:0.35s"><rect x="230" y="276" width="172" height="80" rx="12" fill="#0f1a2c" stroke="#24324a"/><rect x="230" y="276" width="4" height="80" rx="2" fill="#7c5cff"/><text x="250" y="315" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#7c5cff">2,000</text><text x="250" y="340" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8aa0b8">simulated races / plan</text></g>
-<g class="fade" style="animation-delay:0.5s"><rect x="412" y="276" width="172" height="80" rx="12" fill="#0f1a2c" stroke="#24324a"/><rect x="412" y="276" width="4" height="80" rx="2" fill="#ff3d81"/><text x="432" y="315" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#ff3d81">81.8%</text><text x="432" y="340" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8aa0b8">real times in 80% band</text></g>
+<text x="48" y="64" font-family="'Courier New', Courier, monospace" font-size="14" letter-spacing="4" fill="#00e5ff">// PROBABILISTIC ML · LIVE PRODUCT</text>
+<text x="48" y="122" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#ffffff">Pitwall</text>
+<text x="48" y="156" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#e6edf7">Bayesian modelling + Monte Carlo simulation</text>
+<text x="48" y="194" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#8aa0b8">A hierarchical Bayesian model fitted to 103k rows of</text>
+<text x="48" y="217" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#8aa0b8">real F1 timing data, a vectorised Monte Carlo engine,</text>
+<text x="48" y="240" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#8aa0b8">and leave-one-out backtests, served as a live web app.</text>
+<g class="fade" style="animation-delay:0.2s"><rect x="48" y="276" width="172" height="80" rx="12" fill="#0f1a2c" stroke="#24324a"/><rect x="48" y="276" width="4" height="80" rx="2" fill="#00e5ff"/><text x="68" y="315" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#00e5ff">103k</text><text x="68" y="340" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8aa0b8">rows of timing data</text></g>
+<g class="fade" style="animation-delay:0.35s"><rect x="230" y="276" width="172" height="80" rx="12" fill="#0f1a2c" stroke="#24324a"/><rect x="230" y="276" width="4" height="80" rx="2" fill="#7c5cff"/><text x="250" y="315" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#7c5cff">2,000</text><text x="250" y="340" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8aa0b8">Monte Carlo runs / plan</text></g>
+<g class="fade" style="animation-delay:0.5s"><rect x="412" y="276" width="172" height="80" rx="12" fill="#0f1a2c" stroke="#24324a"/><rect x="412" y="276" width="4" height="80" rx="2" fill="#ff3d81"/><text x="432" y="315" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#ff3d81">81.8%</text><text x="432" y="340" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8aa0b8">coverage of 80% interval</text></g>
 <rect x="48" y="384" width="64" height="26" rx="13.0" fill="#0f1a2c" stroke="#2a3850"/><text x="80" y="401.3" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8aa0b8">Python</text>
 <rect x="120" y="384" width="111" height="26" rx="13.0" fill="#0f1a2c" stroke="#2a3850"/><text x="176" y="401.3" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8aa0b8">JAX + NumPyro</text>
 <rect x="240" y="384" width="78" height="26" rx="13.0" fill="#0f1a2c" stroke="#2a3850"/><text x="279" y="401.3" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8aa0b8">LightGBM</text>
 <rect x="325" y="384" width="71" height="26" rx="13.0" fill="#0f1a2c" stroke="#2a3850"/><text x="361" y="401.3" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8aa0b8">FastAPI</text>
 <rect x="404" y="384" width="105" height="26" rx="13.0" fill="#0f1a2c" stroke="#2a3850"/><text x="457" y="401.3" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8aa0b8">React + Vite</text>
-<rect x="600" y="40" width="560" height="380" rx="14" fill="#15171c" stroke="#262a33"/>
-<text x="628" y="80" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#8b919c">Strategy Lab · Miami Grand Prix · 58 laps</text>
+<rect x="600" y="40" width="560" height="380" rx="14" fill="#060a12" stroke="#1e2a3d"/>
+<text x="628" y="80" font-family="'Courier New', Courier, monospace" font-size="13" letter-spacing="3" fill="#5b6b80">MODEL CARD</text>
 <rect x="1032" y="60" width="77" height="32" rx="16" fill="#22c55e" fill-opacity="0.12" stroke="#22c55e" stroke-opacity="0.55"/><circle class="pulse" cx="1050" cy="76" r="5" fill="#22c55e"/><text x="1064" y="81" font-family="'Courier New', Courier, monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#22c55e">LIVE</text>
-<text x="628" y="118" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#8b919c">Recommended plan</text>
-<text x="628" y="162" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff">1-stop</text>
-<circle cx="790" cy="148" r="13" fill="#15171c" stroke="#ffffff" stroke-width="3.5"/><text x="790" y="153" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#ffffff">H</text><circle cx="822" cy="148" r="13" fill="#15171c" stroke="#facc15" stroke-width="3.5"/><text x="822" y="153" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#facc15">M</text>
-<text x="850" y="154" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#8b919c">Hard → Medium, pit on lap 36</text>
-<rect class="grow" style="transform-origin:left;transform:scaleX(0);animation-name:growx" x="628" y="186" width="313" height="36" rx="4" fill="#ececec"/><rect class="grow" style="transform-origin:left;transform:scaleX(0);animation-name:growx;animation-delay:.6s" x="943" y="186" width="189" height="36" rx="4" fill="#ffd12e"/><text x="640" y="209" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#15171c">Hard · 36 laps</text><text x="955" y="209" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#15171c">Medium · 22 laps</text><text x="628" y="242" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#6b717c">Lap 1</text><text x="941" y="242" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#e6e8eb">▲ 36</text><text x="1132" y="242" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#6b717c">58</text>
-<g class="fade" style="animation-delay:1.00s"><text x="628" y="302" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8b919c">Expected race time</text><text x="628" y="336" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#ffffff">1:31:28.7</text><text x="628" y="358" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b717c">average of simulated races</text></g>
-<g class="fade" style="animation-delay:1.15s"><text x="796" y="302" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8b919c">Beats next-best plan</text><text x="796" y="336" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#ffffff">60%</text><text x="796" y="358" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b717c">of 2,000 simulated races</text></g>
-<g class="fade" style="animation-delay:1.30s"><text x="964" y="302" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8b919c">Pit stop loss</text><text x="964" y="336" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#ffffff">18.9 s</text><text x="964" y="358" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b717c">17.1 s under a safety car</text></g>
-<line x1="628" y1="378" x2="1132" y2="378" stroke="#262a33"/>
-<text x="628" y="402" font-family="'Courier New', Courier, monospace" font-size="11" fill="#6b717c">Real output from the live app</text>
-<text x="1132" y="402" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="11" fill="#6b717c">2023–25 cars</text>
+<g class="fade" style="animation-delay:0.30s">
+<rect x="628" y="104" width="4" height="90" rx="2" fill="#00e5ff"/>
+<text x="644" y="118" font-family="'Courier New', Courier, monospace" font-size="12" font-weight="700" letter-spacing="2.5" fill="#00e5ff">DATA</text>
+<text x="644" y="140" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8aa0b8">Source</text><text x="770" y="140" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff">OpenF1 + Jolpica APIs</text>
+<text x="644" y="164" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8aa0b8">Rows</text><text x="770" y="164" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff">103,123 → 79,411 after cleaning</text>
+<text x="644" y="188" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8aa0b8">Coverage</text><text x="770" y="188" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff">92 events, 2023–2026</text>
+</g>
+<g class="fade" style="animation-delay:0.55s">
+<rect x="628" y="208" width="4" height="90" rx="2" fill="#7c5cff"/>
+<text x="644" y="222" font-family="'Courier New', Courier, monospace" font-size="12" font-weight="700" letter-spacing="2.5" fill="#7c5cff">MODEL</text>
+<text x="644" y="244" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8aa0b8">Fit</text><text x="770" y="244" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff">Hierarchical Bayesian (NumPyro)</text>
+<text x="644" y="268" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8aa0b8">Simulation</text><text x="770" y="268" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff">Vectorised Monte Carlo, 2,000 runs</text>
+<text x="644" y="292" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8aa0b8">Challenger</text><text x="770" y="292" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff">LightGBM baseline</text>
+</g>
+<g class="fade" style="animation-delay:0.80s">
+<rect x="628" y="312" width="4" height="90" rx="2" fill="#ff3d81"/>
+<text x="644" y="326" font-family="'Courier New', Courier, monospace" font-size="12" font-weight="700" letter-spacing="2.5" fill="#ff3d81">VALIDATION</text>
+<text x="644" y="348" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8aa0b8">Method</text><text x="770" y="348" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff">Leave-one-out over 84 held-out events</text>
+<text x="644" y="372" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8aa0b8">Calibration</text><text x="770" y="372" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff">81.8% inside 80% interval</text>
+<text x="644" y="396" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8aa0b8">Decisions</text><text x="770" y="396" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff">60% of 157 calls vs 54% baseline</text>
+</g>
 </svg>
